@@ -5,16 +5,16 @@ const WHATSAPP_NUMBER = "249912405246";
 
 const FAQS_AR = [
   { q: "بكام الصفحة؟", a: "عندنا 3 باقات: صفحة مطعم 50$، متجر 80$، عيادة 50$. التسليم في 24 - 48 ساعة، والدفع بعد ما تشوف الشغل." },
-  { q: "التسليم في قد ايه؟", a: "صفحة المطعم والعيادة في 24 ساعة، والمتجر في 48 ساعة." },
+  { q: "التسليم في قد ايه؟", a: "صفحة المطعم والعيادة اومعمل تحليل في 24 ساعة، والمتجر في 48 ساعة." },
   { q: "ادفع ازاي؟", a: "بتدفع بعد ما تشوف شغلك وتوافق عليه. بنقبل بنكك، فودافون كاش، انستا باي، وتحويل بنكي." },
-  { q: "مكانكم فين؟", a: "احنا في أسوان، وبنشتغل مع كل المحافظات والسودان أونلاين." },
+  { q: "مكانكم فين؟", a: "بنشتغل أونلاين وبنوصل لأي مكان." },
 ];
 
 const FAQS_EN = [
   { q: "How much?", a: "We have 3 packages: Restaurant page $50, Store $80, Clinic $50. Delivery in 24 - 48 hours, and you pay after you see your work." },
   { q: "Delivery time?", a: "Restaurant and clinic pages in 24 hours, store in 48 hours." },
   { q: "How to pay?", a: "You pay after you approve your page. We accept Bankak, Vodafone Cash, InstaPay, and bank transfer." },
-  { q: "Where are you?", a: "We are in Aswan, and we work with all Egypt and Sudan online." },
+  { q: "Where are you?", a: "We work online and deliver anywhere." },
 ];
 
 export default function ChatBot() {
