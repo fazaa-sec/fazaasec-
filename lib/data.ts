@@ -130,3 +130,40 @@ export const PROJECTS: Project[] = [
     status: 'Private',
   },
 ];
+
+export const STATS = [
+  { value: '20+', label: 'Projects Built & Secured' },
+  { value: '48h', label: 'Audit Delivery' },
+  { value: '100%', label: 'Leaks Fixed' },
+  { value: '6+', label: 'Years Experience' },
+];
+
+export const SKILL_GROUPS = [
+  {
+    title: 'Build',
+    skills: ['Web Apps', 'Next.js', 'React', 'Flutter', 'Android Apps', 'Telegram Bots'],
+  },
+  {
+    title: 'Break',
+    skills: ['RLS Audit', 'IDOR', 'Exposed API Keys', 'Open Tables', 'Privilege Escalation', 'SOC Detections', 'Threat Intel'],
+  },
+  {
+    title: 'Secure',
+    skills: ['Key Rotation', 'Secure RLS Policies', 'Fix Code', 'Monitoring', 'Updates', 'PDF Report', 'Monthly Report'],
+  },
+];
+
+export const SOFT_SKILLS = [
+  { title: 'Problem Solving', desc: 'I find why the leak happened, not just where.' },
+  { title: 'Attention to Detail', desc: 'No open tables, no leaked keys, zero-drfit config.' },
+  { title: 'Fast Learner', desc: 'Rapidly adapting to new AI tools and security threats.' },
+  { title: 'Clear Communication', desc: 'I explain the fix in plain language, not just technical jargon.' },
+];
+
+export const TERMINAL_TEXT = [
+  "> I'm Muatez Mhgoub Margani - FAZAA SEC",
+  '> I work across cybersecurity and web development from Sudan , with 6 years hands-on.',
+  '> I build apps and break them before someone else does.',
+  '> AI tools ship fast, and ship leaky defaults: open tables, keys in frontend, trusting the client.',
+  '> I find those first, show you the proof, and fix them.',
+];
