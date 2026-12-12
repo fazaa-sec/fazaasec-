@@ -7,7 +7,6 @@ export type ServiceItem = {
   id: ServiceId;
   title: string;
   tag?: string;
-  price: string;
   description: string;
   icon: 'search' | 'tool' | 'lock';
 };
@@ -17,14 +16,12 @@ export const SERVICES: ServiceItem[] = [
     id: 'Audit',
     title: 'Audit',
     tag: '48h',
-    price: 'From $149',
     description: 'I do a full security audit in 48 hours: RLS, IDOR, Exposed Keys + PDF Report',
     icon: 'search',
   },
   {
     id: 'Build',
     title: 'Build',
-    price: 'From $500',
     description:
       'I build your website / app from zero to launch, built right and secured from day one',
     icon: 'tool',
@@ -33,7 +30,6 @@ export const SERVICES: ServiceItem[] = [
     id: 'Secure',
     title: 'Secure',
     tag: 'Monthly',
-    price: 'From $199/mo',
     description: 'Monthly protection by me: Monitoring + Updates + Monthly Report',
     icon: 'lock',
   },
@@ -123,12 +119,6 @@ export const PROJECTS: Project[] = [
     description: PRIVATE_NOTE,
     status: 'Private',
   },
-  {
-    name: 'Jobs3',
-    stack: ['HTML', 'Web'],
-    description: PRIVATE_NOTE,
-    status: 'Private',
-  },
 ];
 
 export const STATS = [
@@ -144,7 +134,7 @@ export const SKILL_GROUPS = [
     skills: ['Web Apps', 'Next.js', 'React', 'Flutter', 'Android Apps', 'Telegram Bots'],
   },
   {
-    title: 'Break',
+    title: 'Test',
     skills: ['RLS Audit', 'IDOR', 'Exposed API Keys', 'Open Tables', 'Privilege Escalation', 'SOC Detections', 'Threat Intel'],
   },
   {
@@ -163,7 +153,7 @@ export const SOFT_SKILLS = [
 export const TERMINAL_TEXT = [
   "> I'm Muatez Mhgoub Margani - FAZAA SEC",
   '> I work across cybersecurity and web development from Sudan , with 6 years hands-on.',
-  '> I build apps and break them before someone else does.',
+  '> I build apps and test them before someone else does.',
   '> AI tools ship fast, and ship leaky defaults: open tables, keys in frontend, trusting the client.',
   '> I find those first, show you the proof, and fix them.',
 ];
