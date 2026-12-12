@@ -2,7 +2,7 @@ const TEMPLATES = [
   {
     title: 'Restaurant Page',
     desc: 'Menu, food photos, WhatsApp order button, and location.',
-    price: '$50',
+    price: '$',
     time: 'Delivery in 24h',
     image: '/restaurant.jpg',
     emoji: '🍔',
@@ -10,7 +10,7 @@ const TEMPLATES = [
   {
     title: 'Perfume / Fashion Store',
     desc: 'Product showcase, prices, WhatsApp buy button, and Instagram link.',
-    price: '$80',
+    price: '$',
     time: 'Delivery in 48h',
     image: '/perfume.jpg',
     emoji: '👗',
@@ -18,7 +18,7 @@ const TEMPLATES = [
   {
     title: 'Doctor / Clinic Page',
     desc: 'Clinic services, booking times, patient reviews, and WhatsApp button.',
-    price: '$50',
+    price: '$',
     time: 'Delivery in 24h',
     image: '/clinic.jpg',
     emoji: '🩺',
