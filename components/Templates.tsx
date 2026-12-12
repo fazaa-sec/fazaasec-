@@ -2,7 +2,6 @@ const TEMPLATES = [
   {
     title: 'Restaurant Page',
     desc: 'Menu, food photos, WhatsApp order button, and location.',
-    price: '$',
     time: 'Delivery in 24h',
     image: '/restaurant.jpg',
     emoji: '🍔',
@@ -10,7 +9,6 @@ const TEMPLATES = [
   {
     title: 'Perfume / Fashion Store',
     desc: 'Product showcase, prices, WhatsApp buy button, and Instagram link.',
-    price: '$',
     time: 'Delivery in 48h',
     image: '/perfume.jpg',
     emoji: '👗',
@@ -18,7 +16,6 @@ const TEMPLATES = [
   {
     title: 'Doctor / Clinic Page',
     desc: 'Clinic services, booking times, patient reviews, and WhatsApp button.',
-    price: '$',
     time: 'Delivery in 24h',
     image: '/clinic.jpg',
     emoji: '🩺',
@@ -43,8 +40,8 @@ export default function Templates() {
               <h3 className="text-xl font-bold">{t.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-white/70">{t.desc}</p>
               <div className="mt-4 flex items-center justify-between">
-                <span className="text-2xl font-bold text-emerald-400">{t.price}</span>
                 <span className="text-xs text-white/50">{t.time}</span>
+                <span className="text-xs font-bold text-emerald-400">Ask for price on WhatsApp</span>
               </div>
               <a href="#contact" className="mt-4 block rounded-lg bg-emerald-400 py-2.5 text-center font-bold text-black">
                 Order This on WhatsApp
