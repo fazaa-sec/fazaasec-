@@ -6,7 +6,6 @@ import Hero from '@/components/Hero';
 import Navbar from '@/components/Navbar';
 import Projects from '@/components/Projects';
 import Services from '@/components/Services';
-import Templates from '@/components/Templates';
 import { LangProvider } from '@/components/LanguageContext';
 import { STATS, SKILL_GROUPS, SOFT_SKILLS, TERMINAL_TEXT } from '@/lib/data';
 
@@ -18,7 +17,6 @@ export default function Home() {
         <Hero />
         <Services />
         <Projects />
-        <Templates />
         <About />
 
         {/* STATS */}
