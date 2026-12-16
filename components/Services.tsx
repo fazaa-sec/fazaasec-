@@ -5,7 +5,7 @@ import ServiceButton from './ServiceButton';
 export default function Services() {
   return (
     <section id="services" className="section">
-      <h2 className="h2">Pick the job. The price is on the label.</h2>
+      <h2 className="h2">Pick the service you need.</h2>
 
       <ul className="panel mt-12 grid overflow-hidden md:grid-cols-3 md:divide-x md:divide-white/10 max-md:divide-y max-md:divide-white/10">
         {SERVICES.map((s) => (
@@ -21,7 +21,6 @@ export default function Services() {
               )}
             </div>
             <h3 className="mt-6 text-2xl font-bold">{s.title}</h3>
-            <p className="mt-1 text-3xl font-extrabold text-neon">{s.price}</p>
             <p className="mt-5 flex-1 leading-relaxed text-white/70">{s.description}</p>
             <ServiceButton service={s.id} label={`Request ${s.title}`} />
           </li>
