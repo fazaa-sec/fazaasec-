@@ -7,7 +7,6 @@ export type ServiceItem = {
   id: ServiceId;
   title: string;
   tag?: string;
-  price: string;
   description: string;
   icon: 'search' | 'tool' | 'lock';
 };
@@ -16,15 +15,13 @@ export const SERVICES: ServiceItem[] = [
   {
     id: 'Audit',
     title: 'Audit',
-    tag: '48h',
-    price: 'From $149',
-    description: 'Full security audit in 48 hours: RLS, IDOR, Exposed Keys + PDF Report',
+    tag: 'Start here',
+    description: 'Full security audit: RLS, IDOR, Exposed Keys + PDF Report',
     icon: 'search',
   },
   {
     id: 'Build',
     title: 'Build',
-    price: 'From $500',
     description:
       'Build website / app from zero to launch, built right and secured from day one',
     icon: 'tool',
@@ -33,7 +30,6 @@ export const SERVICES: ServiceItem[] = [
     id: 'Secure',
     title: 'Secure',
     tag: 'Monthly',
-    price: 'From $199/mo',
     description: 'Monthly protection: Monitoring + Updates + Monthly Report',
     icon: 'lock',
   },
@@ -46,14 +42,11 @@ export type Project = {
   stack: string[];
   description: string;
   status: ProjectStatus;
-  /** Public repo link. Private projects never have one. */
   repo?: string;
 };
 
 const PRIVATE_NOTE = 'Private Project - Details on request';
 
-// TODO: replace `repo` with each project's exact repository URL once you want deep links.
-// Until then the public projects link to your GitHub profile.
 export const PROJECTS: Project[] = [
   {
     name: 'SCO Detections Lab',
@@ -135,4 +128,33 @@ export const PROJECTS: Project[] = [
     description: PRIVATE_NOTE,
     status: 'Private',
   },
+];
+
+export const STATS = [
+  { label: 'Projects Built', value: '8+' },
+  { label: 'Focus', value: 'SOC / Threat Intel' },
+  { label: 'Stack', value: 'Next.js / Supabase' },
+  { label: 'Approach', value: 'Build & Secure' },
+];
+
+export const SKILL_GROUPS = [
+  { title: 'Security', skills: ['SOC', 'Threat Intel', 'Sigma', 'KQL', 'Malware Analysis'] },
+  { title: 'Development', skills: ['Next.js', 'TypeScript', 'Python', 'Supabase', 'PostgreSQL'] },
+  { title: 'DevSecOps', skills: ['Vercel', 'RLS', 'HMAC', 'Service Role'] },
+];
+
+export const SOFT_SKILLS = [
+  { title: 'Analysis', desc: 'Breaking down threats and problems step by step.' },
+  { title: 'Problem Solving', desc: 'Finding the root cause, not just the symptom.' },
+  { title: 'Documentation', desc: 'Clear reports you can actually act on.' },
+  { title: 'Communication', desc: 'Explaining security in simple words.' },
+];
+
+export const TERMINAL_TEXT = [
+  '$ whoami',
+  'muatez - SOC / Threat Intel / Secure Builder',
+  '$ ls projects/',
+  'Sudan Jobs 24  Threat Intel  AI SOC Copilot',
+  '$ ./secure.sh',
+  'Build. Break. Secure.',
 ];
