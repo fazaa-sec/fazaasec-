@@ -35,7 +35,7 @@ export const SERVICES: ServiceItem[] = [
   },
 ];
 
-export type ProjectStatus = 'Secured' | 'Built' | 'Private';
+export type ProjectStatus = 'Secured' | 'Built';
 
 export type Project = {
   name: string;
@@ -43,13 +43,21 @@ export type Project = {
   description: string;
   status: ProjectStatus;
   repo?: string;
+  live?: string;
 };
-
-const PRIVATE_NOTE = 'Private Project - Details on request';
 
 export const PROJECTS: Project[] = [
   {
-    name: 'SCO Detections Lab',
+    name: 'Sudan Jobs 24',
+    stack: ['Next.js', 'Supabase', 'PostgreSQL', 'Vercel', 'GitHub Actions'],
+    description:
+      'Live job platform for the Sudanese community, built and secured end to end: database designed from scratch (Jobs + Reports), locked-down RLS with server-only service role access, auto-moderation trigger (3 reports closes a job), and privacy protection with HMAC-hashed IPs and hidden WhatsApp numbers.',
+    status: 'Secured',
+    repo: 'https://github.com/fazaa-sec/sudan-jobs-24',
+    live: 'https://sudan-jobs-24.vercel.app',
+  },
+  {
+    name: 'SOC Detections Lab',
     stack: ['KQL', 'Azure Sentinel', 'MITRE ATT&CK'],
     description: 'Detection lab for SOC',
     status: 'Secured',
@@ -96,37 +104,6 @@ export const PROJECTS: Project[] = [
     description: 'Real estate app',
     status: 'Built',
     repo: GITHUB_URL,
-  },
-  {
-    name: 'Sudan Jobs Bot',
-    stack: ['Python', 'Telegram Bot'],
-    description: 'Bot that posts Sudan jobs automatically',
-    status: 'Built',
-    repo: GITHUB_URL,
-  },
-  {
-    name: 'SIM Guardian',
-    stack: ['Kotlin', 'Android', 'Security'],
-    description: PRIVATE_NOTE,
-    status: 'Private',
-  },
-  {
-    name: 'Eagle',
-    stack: ['CSS', 'Web'],
-    description: PRIVATE_NOTE,
-    status: 'Private',
-  },
-  {
-    name: 'AhlalNeil',
-    stack: ['Web'],
-    description: PRIVATE_NOTE,
-    status: 'Private',
-  },
-  {
-    name: 'Jobs3',
-    stack: ['HTML', 'Web'],
-    description: PRIVATE_NOTE,
-    status: 'Private',
   },
 ];
 
