@@ -55,7 +55,37 @@ export default function Projects() {
     <section id="projects" className="section">
       <h2 className="h2">{PROJECTS.length} projects across defense, detection and delivery.</h2>
 
-      <img src="/case-studies/case.jpg" className="mt-8 h-64 w-full rounded-2xl object-cover md:h-80" alt="" />
+      <img
+        src="/case-studies/case.jpg"
+        className="mt-8 h-64 w-full rounded-2xl object-cover md:h-80"
+        alt="Sudan Jobs security case study"
+      />
+
+      <div className="mt-8 rounded-2xl border border-white/10 bg-white/5 p-6">
+        <p className="font-mono text-sm text-neon">Case study</p>
+        <h3 className="mt-2 text-2xl font-bold">Sudan Jobs: from D to A</h3>
+
+        <div className="mt-6 grid gap-6 md:grid-cols-3">
+          <div>
+            <h4 className="font-bold">The problem</h4>
+            <p className="mt-2 text-sm leading-relaxed text-white/70">
+              A live jobs platform handling user accounts and applications, scoring D on security headers.
+            </p>
+          </div>
+          <div>
+            <h4 className="font-bold">What I did</h4>
+            <p className="mt-2 text-sm leading-relaxed text-white/70">
+              Audited the app end to end, hardened the security headers, and reviewed access control on user data.
+            </p>
+          </div>
+          <div>
+            <h4 className="font-bold">The result</h4>
+            <p className="mt-2 text-sm leading-relaxed text-white/70">
+              Security headers score raised from D to A, with the platform live and serving users.
+            </p>
+          </div>
+        </div>
+      </div>
 
       <div className="mt-12 space-y-14">
         {GROUPS.map((g) => {
