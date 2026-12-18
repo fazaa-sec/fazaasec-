@@ -14,16 +14,20 @@ export default function Hero() {
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-16 sm:px-8 sm:pb-28 sm:pt-24 lg:grid-cols-[1.5fr_1fr]">
         <div>
           <h1 className="text-[2.6rem] font-extrabold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">
-            I Build &amp; Secure AI-Built Apps Before They Leak.
+            I Build Secure Apps. I Fix AI-Built Ones Before They Leak.
           </h1>
 
           <p className="mt-7 font-mono text-xl font-medium text-neon sm:text-2xl">
-            {'Build -> Break -> Secure'}
+            {'Build -> Audit -> Secure'}
           </p>
 
           <p className="mt-5 max-w-xl text-base leading-relaxed text-white/70 sm:text-lg">
             FAZAA SEC audits and builds web and mobile apps. I find the open tables, leaked keys
             and broken access checks that AI-generated code ships with, then fix them.
+          </p>
+
+          <p className="mt-4 font-mono text-sm text-white/50">
+            This site scores A on security headers. Sudan Jobs went from D to A.
           </p>
 
           <div className="mt-9 flex flex-wrap gap-3">
@@ -56,7 +60,7 @@ export default function Hero() {
                   ✓
                 </span>
                 <span>{item}</span>
-              </li>
+              </ul>
             ))}
           </ul>
         </aside>
