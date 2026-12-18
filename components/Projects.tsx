@@ -9,39 +9,43 @@ const GROUPS: { status: ProjectStatus; title: string; blurb: string }[] = [
 
 function ProjectRow({ p }: { p: Project }) {
   return (
-    <li className="grid gap-3 py-5 md:grid-cols-[1.1fr_1fr_1.3fr_auto] md:items-center md:gap-6">
-      <h4 className="text-lg font-semibold">{p.name}</h4>
+    <li className="py-6">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h4 className="text-lg font-semibold">{p.name}</h4>
 
-      <ul className="flex flex-wrap gap-1.5" aria-label="Tech stack">
+        <div className="flex gap-4">
+          {p.live && (
+            <ExtLink
+              href={p.live}
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-neon hover:underline"
+              aria-label={`${p.name} live site`}
+            >
+              Live ↗
+            </ExtLink>
+          )}
+          {p.repo && (
+            <ExtLink
+              href={p.repo}
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-neon hover:underline"
+              aria-label={`${p.name} on GitHub`}
+            >
+              <Icon name="github" className="h-4 w-4" /> GitHub
+            </ExtLink>
+          )}
+        </div>
+      </div>
+
+      <p className="mt-3 max-w-3xl text-sm leading-relaxed text-white/75">
+        {p.description}
+      </p>
+
+      <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Tech stack">
         {p.stack.map((t) => (
           <li key={t} className="rounded border border-white/15 px-2 py-0.5 font-mono text-xs text-white/70">
             {t}
           </li>
         ))}
       </ul>
-
-      <p className="text-sm text-white/75">{p.description}</p>
-
-      <div className="flex gap-4 md:justify-end">
-        {p.live && (
-          <ExtLink
-            href={p.live}
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-neon hover:underline"
-            aria-label={`${p.name} live site`}
-          >
-            Live ↗
-          </ExtLink>
-        )}
-        {p.repo && (
-          <ExtLink
-            href={p.repo}
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-neon hover:underline"
-            aria-label={`${p.name} on GitHub`}
-          >
-            <Icon name="github" className="h-4 w-4" /> GitHub
-          </ExtLink>
-        )}
-      </div>
     </li>
   );
 }
@@ -51,7 +55,7 @@ export default function Projects() {
     <section id="projects" className="section">
       <h2 className="h2">{PROJECTS.length} projects across defense, detection and delivery.</h2>
 
-      <img src="/case-studies/case.jpg" className="mt-8 h-64 w-full rounded-2xl object-cover md:h-80" />
+      <img src="/case-studies/case.jpg" className="mt-8 h-64 w-full rounded-2xl object-cover md:h-80" alt="" />
 
       <div className="mt-12 space-y-14">
         {GROUPS.map((g) => {
