@@ -4,15 +4,15 @@ import { useState } from 'react';
 const WHATSAPP_NUMBER = "249912405246";
 
 const FAQS_AR = [
-  { q: "بكام الصفحة؟", a: "عندنا 3 باقات: صفحة مطعم 50$، متجر 80$، عيادة 50$. التسليم في 24 - 48 ساعة، والدفع بعد ما تشوف الشغل." },
-  { q: "التسليم في قد ايه؟", a: "صفحة المطعم والعيادة اومعمل تحليل في 24 ساعة، والمتجر في 48 ساعة." },
+  { q: "بكام الصفحة؟", a: "السعر حسب نوع الصفحة، كلمني واتساب وأقولك السعر، والدفع بعد ما تشوف الشغل." },
+  { q: "التسليم في قد ايه؟", a: "التسليم حسب نوع الصفحة، كلمني واتساب وأقولك المدة بالضبط." },
   { q: "ادفع ازاي؟", a: "بتدفع بعد ما تشوف شغلك وتوافق عليه. بنقبل بنكك، فودافون كاش، انستا باي، وتحويل بنكي." },
   { q: "مكانكم فين؟", a: "بنشتغل أونلاين وبنوصل لأي مكان." },
 ];
 
 const FAQS_EN = [
-  { q: "How much?", a: "We have 3 packages: Restaurant page $50, Store $80, Clinic $50. Delivery in 24 - 48 hours, and you pay after you see your work." },
-  { q: "Delivery time?", a: "Restaurant and clinic pages in 24 hours, store in 48 hours." },
+  { q: "How much?", a: "Price depends on the page type. Message me on WhatsApp for the price, and you pay after you see your work." },
+  { q: "Delivery time?", a: "Delivery depends on the page type. Message me on WhatsApp for the exact time." },
   { q: "How to pay?", a: "You pay after you approve your page. We accept Bankak, Vodafone Cash, InstaPay, and bank transfer." },
   { q: "Where are you?", a: "We work online and deliver anywhere." },
 ];
@@ -75,36 +75,4 @@ export default function ChatBot() {
               <button onClick={() => setLang(lang === 'ar' ? 'en' : 'ar')} className="rounded-full bg-black px-2.5 py-1 text-xs font-bold text-white">
                 {lang === 'ar' ? 'EN' : 'عربي'}
               </button>
-              <button onClick={() => setOpen(false)} className="text-xl font-bold">✕</button>
-            </div>
-          </div>
-
-          <div className="flex-1 space-y-3 overflow-y-auto p-4">
-            {messages.map((m, i) => (
-              <div key={i} className={m.from === 'bot' ? 'mr-auto max-w-[85%] rounded-xl rounded-tl-none bg-white/10 px-3 py-2 text-sm' : 'ml-auto max-w-[85%] rounded-xl rounded-tr-none bg-emerald-400 px-3 py-2 text-sm text-black'}>
-                {m.text}
-              </div>
-            ))}
-            <a href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lang === 'ar' ? 'أهلا، عايز صفحة لمشروعي' : 'Hi, I want a page for my business')}`} target="_blank" className="block rounded-xl bg-[#25D366] py-2.5 text-center text-sm font-bold text-black">
-              {lang === 'ar' ? 'كمل على واتساب 📱' : 'Continue on WhatsApp 📱'}
-            </a>
-          </div>
-
-          <div className="border-t border-white/10 p-3">
-            <div className="mb-2 flex flex-wrap gap-1.5">
-              {currentFaqs.map((f) => (
-                <button key={f.q} onClick={() => send(f.q)} className="rounded-full border border-white/20 px-2.5 py-1 text-xs text-white/80">
-                  {f.q}
-                </button>
-              ))}
-            </div>
-            <div className="flex gap-2">
-              <input value={input} onChange={(e) => setInput(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && send(input)} placeholder={lang === 'ar' ? 'اكتب سؤالك...' : 'Type your question...'} className="flex-1 rounded-lg bg-white/10 px-3 py-2 text-sm outline-none" />
-              <button onClick={() => send(input)} className="rounded-lg bg-emerald-400 px-3 font-bold text-black">➤</button>
-            </div>
-          </div>
-        </div>
-      )}
-    </>
-  );
-  }
+              <button onClick={() => setOpen(false
