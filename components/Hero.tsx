@@ -9,7 +9,7 @@ export default function Hero() {
   return (
     <section id="top" className="relative overflow-hidden">
       <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden="true" />
-      <img src="/hero/hero.jpg" className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-40" />
+      <img src="/hero/hero.jpg" className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-40" alt="" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-16 sm:px-8 sm:pb-28 sm:pt-24 lg:grid-cols-[1.5fr_1fr]">
         <div>
@@ -24,10 +24,6 @@ export default function Hero() {
           <p className="mt-5 max-w-xl text-base leading-relaxed text-white/70 sm:text-lg">
             FAZAA SEC audits and builds web and mobile apps. I find the open tables, leaked keys
             and broken access checks that AI-generated code ships with, then fix them.
-          </p>
-
-          <p className="mt-4 font-mono text-sm text-white/50">
-            This site scores A on security headers. Sudan Jobs went from D to A.
           </p>
 
           <div className="mt-9 flex flex-wrap gap-3">
@@ -60,7 +56,7 @@ export default function Hero() {
                   ✓
                 </span>
                 <span>{item}</span>
-              </ul>
+              </li>
             ))}
           </ul>
         </aside>
