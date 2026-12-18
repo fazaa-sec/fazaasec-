@@ -26,16 +26,52 @@ const EDUCATION = [
   },
 ];
 
+const CERTIFICATIONS = [
+  {
+    title: 'Certified in Cybersecurity (Professional Certificate)',
+    place: 'ISC2 via Coursera',
+    period: 'Nov 2025',
+    desc: 'Security Principles | Incident Response | Access Control | Network Security | Security Operations',
+  },
+  {
+    title: 'Digital Forensics Workshop',
+    place: 'Cybersecurity Club - King Saud University',
+    period: 'May 2026',
+    desc: '4 Hours | Digital Forensics | Digital Evidence',
+  },
+  {
+    title: 'Google AI',
+    place: 'Google',
+    period: 'Credential ID: PSA3CFZ8C4O7',
+    desc: 'Artificial Intelligence | AI Essentials',
+  },
+  {
+    title: 'Red Hat Certified Engineer (RHCE) EX294: Unit 1',
+    place: 'Pearson',
+    period: 'Apr 2026',
+    desc: 'Credential ID: AAPRMP0PU6L1 | Linux Administration | Ansible Automation',
+  },
+  {
+    title: 'Certified in Cybersecurity - Specialization',
+    place: 'United Latino Students Association',
+    period: 'Credential ID: QBHTBSWV5YNP',
+    desc: 'Cybersecurity Fundamentals',
+  },
+  {
+    title: 'Introduction to Ethical Hacking and Recon Techniques',
+    place: 'Packt via Coursera',
+    period: 'Sep 2025',
+    desc: 'Ethical Hacking | Recon | Information Gathering',
+  },
+];
+
 const COURSES = [
   'Advanced SOC & Threat Intelligence',
-  'Certified in Cybersecurity (CC) Specialization',
   'Network Security & Compliance',
   'Advanced Malware Analysis',
   'Python for Cybersecurity',
-  'RHEL Administration',
   'Microsoft SC-900 Preparation',
   'Generative AI & AI Tools',
-  'Google AI',
 ];
 
 export default function Experience() {
@@ -68,6 +104,21 @@ export default function Experience() {
             <p className="mt-1 font-medium text-white/80">{edu.place}</p>
           </div>
         ))}
+      </div>
+
+      <h2 className="mt-16 text-3xl font-bold">Certifications</h2>
+
+      <div className="mt-10 space-y-4">
+        {CERTIFICATIONS.map((cert) => (
+          <div key={cert.title + cert.place} className="rounded-2xl border border-white/10 bg-white/5 p-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="text-xl font-bold">{cert.title}</h3>
+              <span className="text-sm font-bold text-emerald-400">{cert.period}</span>
+            </div>
+            <p className="mt-1 font-medium text-white/80">{cert.place}</p>
+            <p className="mt-2 text-sm leading-relaxed text-white/70">{cert.desc}</p>
+          </div>
+          ))}
       </div>
 
       <h2 className="mt-16 text-3xl font-bold">Courses & Training</h2>
