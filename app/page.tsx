@@ -1,6 +1,7 @@
 import About from '@/components/About';
 import ChatBot from '@/components/ChatBot';
 import Contact from '@/components/Contact';
+import Experience from '@/components/Experience';
 import Footer from '@/components/Footer';
 import Hero from '@/components/Hero';
 import Navbar from '@/components/Navbar';
@@ -19,6 +20,7 @@ export default function Home() {
         <Services />
         <Projects />
         <About />
+        <Experience />
 
         {/* STATS */}
         <section className="mx-auto max-w-6xl px-4 py-10">
