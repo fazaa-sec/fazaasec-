@@ -16,8 +16,15 @@ export const metadata: Metadata = {
   title: { default: title, template: `%s | ${BRAND}` },
   description,
   alternates: { canonical: '/' },
-  openGraph: { title, description, url: '/', siteName: BRAND, type: 'website' },
-  twitter: { card: 'summary', title, description },
+  openGraph: {
+    title,
+    description,
+    url: '/',
+    siteName: BRAND,
+    type: 'website',
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: title }],
+  },
+  twitter: { card: 'summary_large_image', title, description, images: ['/og.png'] },
   robots: { index: true, follow: true },
 };
 
