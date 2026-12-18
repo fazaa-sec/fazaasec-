@@ -24,7 +24,7 @@ export default function Home() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {STATS.map((s) => (
               <div key={s.label} className="rounded-2xl border border-white/10 bg-white/5 p-5 text-center">
-                <div className="text-3xl font-bold text-blue-400">{s.value}</div>
+                <div className="text-3xl font-bold text-emerald-400">{s.value}</div>
                 <div className="mt-1 text-sm text-white/60">{s.label}</div>
               </div>
             ))}
@@ -40,11 +40,11 @@ export default function Home() {
                 <h3 className="font-bold mb-3">{g.title}</h3>
                 <div className="flex flex-wrap gap-2">
                   {g.skills.map((skill) => (
-                    <span key={skill} className="rounded-full bg-blue-500/20 px-3 py-1 text-xs">{skill}</span>
+                    <span key={skill} className="rounded-full bg-emerald-500/20 px-3 py-1 text-xs">{skill}</span>
                   ))}
                 </div>
               </div>
-            ))}
+          ))}
           </div>
         </section>
 
