@@ -1,58 +1,29 @@
-export const PROJECTS: Project[] = [
-  {
-    name: 'Sudan Jobs 24 - Job Platform',
-    stack: ['Next.js', 'Supabase', 'PostgreSQL', 'Vercel', 'DevSecOps'],
-    description: 'منصة وظائف كاملة للسودانيين في مصر والخليج. صممت الداتابيز من الصفر، RLS مقفول تماماً، الوصول بس بـ Service Role من السيرفر، نظام بلاغات أوتوماتيك 3 بلاغات = قفل الوظيفة، تشفير IP بـ HMAC وحماية أرقام الواتساب.',
-    status: 'Built',
-    repo: 'https://github.com/fazaa-sec/sudan-jobs-24',
-  },
-  {
-    name: 'Threat Intel Portfolio',
-    stack: ['Threat Intel', 'Analysis'],
-    description: 'Threat Intelligence portfolio - analysis and reports',
-    status: 'Secured',
-    repo: 'https://github.com/fazaa-sec/Threat-Intel-Portfolio',
-  },
-  {
-    name: 'LockBit 3.0 TTP Analysis',
-    stack: ['Malware', 'TTPs'],
-    description: 'Analysis of LockBit 3.0 Tactics, Techniques and Procedures',
-    status: 'Built',
-    repo: 'https://github.com/fazaa-sec/LockBit-3.0-TTP-Analysis-',
-  },
-  {
-    name: 'AI SOC Copilot',
-    stack: ['AI', 'SOC'],
-    description: 'AI assistant for Security Operations Center',
-    status: 'Built',
-    repo: 'https://github.com/fazaa-sec/AI-SOC-Copilot',
-  },
-  {
-    name: 'SCO Detections Lab',
-    stack: ['Sigma', 'KQL'],
-    description: 'Detection engineering lab - Sigma / KQL detections',
-    status: 'Built',
-    repo: 'https://github.com/fazaa-sec/SCO-Detections-Lab',
-  },
-  {
-    name: 'SIM Guardian Telegram',
-    stack: ['Python', 'Telegram Bot'],
-    description: 'Telegram bot for SIM protection and security alerts',
-    status: 'Secured',
-    repo: 'https://github.com/fazaa123-spec/sim-guardian-telegram',
-  },
-  {
-    name: 'Sudan Jobs Bot',
-    stack: ['Python', 'Telegram Bot'],
-    description: 'Bot that posts Sudan jobs automatically',
-    status: 'Built',
-    repo: GITHUB_URL,
-  },
-  {
-    name: 'E3maar App',
-    stack: ['Dart', 'Flutter'],
-    description: 'Real estate app',
-    status: 'Built',
-    repo: GITHUB_URL,
-  },
+export const STATS = [
+  { label: 'Projects', value: '8+' },
+  { label: 'Focus', value: 'SOC / Threat Intel' },
+  { label: 'Stack', value: 'Next.js / Supabase' },
+  { label: 'Status', value: 'Built & Secured' },
+];
+
+export const SKILL_GROUPS = [
+  { title: 'Security', skills: ['SOC', 'Threat Intel', 'Sigma', 'KQL', 'Malware Analysis'] },
+  { title: 'Development', skills: ['Next.js', 'TypeScript', 'Python', 'Supabase', 'PostgreSQL'] },
+  { title: 'DevSecOps', skills: ['Vercel', 'RLS', 'HMAC', 'Service Role'] },
+];
+
+export const SOFT_SKILLS = ['Analysis', 'Problem Solving', 'Documentation', 'Teamwork'];
+
+export const TERMINAL_TEXT = [
+  '$ whoami',
+  'fazaa-sec - SOC / Threat Intel',
+  '$ ls projects/',
+  'Sudan Jobs 24  Threat Intel  AI SOC Copilot',
+];
+
+export const SERVICE_OPTIONS = [
+  'SOC / Detection Engineering',
+  'Threat Intelligence',
+  'Web Security',
+  'Next.js / Supabase Development',
+  'Other',
 ];
