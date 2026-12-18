@@ -89,4 +89,56 @@ export default function Experience() {
         {EXPERIENCE.map((job) => (
           <div key={job.place} className="rounded-2xl border border-white/10 bg-white/5 p-5">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <h3 className="text-xl font-bold">{job.role
+              <h3 className="text-xl font-bold">{job.role}</h3>
+              <span className="text-sm font-bold text-emerald-400">{job.period}</span>
+            </div>
+            <p className="mt-1 font-medium text-white/80">{job.place}</p>
+            <p className="mt-2 text-sm leading-relaxed text-white/70">{job.desc}</p>
+          </div>
+        ))}
+      </div>
+
+      <h2 className="mt-16 text-3xl font-bold">Education</h2>
+
+      <div className="mt-10 space-y-4">
+        {EDUCATION.map((edu) => (
+          <div key={edu.title} className="rounded-2xl border border-white/10 bg-white/5 p-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="text-xl font-bold">{edu.title}</h3>
+              <span className="text-sm font-bold text-emerald-400">{edu.period}</span>
+            </div>
+            <p className="mt-1 font-medium text-white/80">{edu.place}</p>
+          </div>
+        ))}
+      </div>
+
+      <h2 className="mt-16 text-3xl font-bold">Certifications</h2>
+
+      <div className="mt-10 space-y-4">
+        {CERTIFICATIONS.map((cert) => (
+          <div key={cert.title + cert.place} className="rounded-2xl border border-white/10 bg-white/5 p-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="text-xl font-bold">{cert.title}</h3>
+              <span className="text-sm font-bold text-emerald-400">{cert.period}</span>
+            </div>
+            <p className="mt-1 font-medium text-white/80">{cert.place}</p>
+            <p className="mt-2 text-sm leading-relaxed text-white/70">{cert.desc}</p>
+          </div>
+        ))}
+      </div>
+
+      <h2 className="mt-16 text-3xl font-bold">Courses & Training</h2>
+
+      <div className="mt-10 flex flex-wrap gap-3">
+        {COURSES.map((course) => (
+          <span
+            key={course}
+            className="rounded-full border border-emerald-400/30 bg-emerald-400/10 px-4 py-2 text-sm font-medium"
+          >
+            {course}
+          </span>
+        ))}
+      </div>
+    </section>
+  );
+}
