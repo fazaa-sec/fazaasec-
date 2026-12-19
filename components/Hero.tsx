@@ -61,6 +61,6 @@ export default function Hero() {
           </ul>
         </aside>
       </div>
-    </section>
+    </section> 
   );
 }
