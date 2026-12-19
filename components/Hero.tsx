@@ -7,7 +7,7 @@ const SCOPE = [
 
 export default function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden">
+<section id="top" className="relative overlow-hidden"> 
       <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden="true" />
       <img src="/hero/hero.jpg" className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-40" alt="" />
 
