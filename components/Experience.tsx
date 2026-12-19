@@ -82,7 +82,7 @@ const COURSES = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="mx-auto max-w-6xl px-4 py-20">
+<section id="experience" className="mx-autom max-w6x1px-4 py-20"> 
       <h2 className="text-3xl font-bold">Experience</h2>
 
       <div className="mt-10 space-y-4">
