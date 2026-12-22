@@ -15,6 +15,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: title, template: `%s | ${BRAND}` },
   description,
+  verification: {
+    google: "5ef422828d438940",
+  },
   alternates: { canonical: '/' },
   openGraph: {
     title,
@@ -25,7 +28,17 @@ export const metadata: Metadata = {
     images: [{ url: '/og.png', width: 1200, height: 630, alt: title }],
   },
   twitter: { card: 'summary_large_image', title, description, images: ['/og.png'] },
-  robots: { index: true, follow: true },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
 };
 
 export const viewport: Viewport = {
