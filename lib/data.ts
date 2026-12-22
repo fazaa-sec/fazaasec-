@@ -104,10 +104,6 @@ export const PROJECTS: Project[] = [
 ];
 
 export const TERMINAL_TEXT = [
-  "Checking RLS policies - FAILED: 3 tables open",
-  "Scanning for exposed keys - FOUND: 1 leaked key",
-  "Testing IDOR - VULNERABLE",
-  "Applying fixes - DONE",
   "All checks passed. App secured.",
 ];
 
