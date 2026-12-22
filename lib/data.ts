@@ -102,3 +102,6 @@ export const PROJECTS: Project[] = [
     status: 'Secured',
   },
 ];
+
+export const TERMINAL_TEXT = [
+  '> nmap -sV fazaa-sec.com
