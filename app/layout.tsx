@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: { default: title, template: `%s | ${BRAND}` },
   description,
   verification: {
-    google: "5ef422828d438940",
+    google: "ef2de00cf2fa472d",
   },
   alternates: { canonical: '/' },
   openGraph: {
