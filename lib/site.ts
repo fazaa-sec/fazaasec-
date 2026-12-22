@@ -1,11 +1,9 @@
 // Single source of truth for site-wide constants.
-// The site URL always comes from the environment, never hardcoded.
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(
-  /\/+$/,
-  '',
-);
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://fazaasec-fazaa.vercel.app'
+).replace(/\/+$/, '');
 
-export const BRAND = 'M. Margani';
+export const BRAND = 'FAZAA SEC';
 export const OWNER_NAME = 'Muatez Mhgoub Margani';
 export const LOCATION = 'Remote';
 export const EXPERIENCE_YEARS = 10;
