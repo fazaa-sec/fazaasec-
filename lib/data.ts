@@ -1,4 +1,4 @@
-export const SERVICE_OPTIONS = ['Audit', 'Build', 'Secure', 'Supabase'] as const;
+export const SERVICE_OPTIONS = ['Audit', 'Build', 'Supabase', 'Secure'] as const;
 export type ServiceId = (typeof SERVICE_OPTIONS)[number];
 
 export type ServiceItem = {
@@ -104,7 +104,8 @@ export const PROJECTS: Project[] = [
 ];
 
 export const TERMINAL_TEXT = [
-  "All checks passed. App secured.",
+  '> nmap -sV fazaa-sec.com',
+  'All checks passed. App secured.',
 ];
 
 export const SOFT_SKILLS = [
