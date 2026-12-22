@@ -104,4 +104,43 @@ export const PROJECTS: Project[] = [
 ];
 
 export const TERMINAL_TEXT = [
-  '> nmap -sV fazaa-sec.com
+  "Checking RLS policies - FAILED: 3 tables open",
+  "Scanning for exposed keys - FOUND: 1 leaked key",
+  "Testing IDOR - VULNERABLE",
+  "Applying fixes - DONE",
+  "All checks passed. App secured.",
+];
+
+export const SOFT_SKILLS = [
+  { title: 'Clear PDF reports', desc: 'Every finding ranked by risk with the exact fix.' },
+  { title: '48h delivery', desc: 'Full audit report in 48 hours, not weeks.' },
+  { title: 'Plain-language fixes', desc: 'No jargon. Devs can apply the fix directly.' },
+  { title: 'Direct WhatsApp support', desc: 'Talk to me directly, no tickets, no waiting.' },
+];
+
+export type SkillGroup = {
+  title: string;
+  skills: string[];
+};
+
+export const SKILL_GROUPS: SkillGroup[] = [
+  {
+    title: 'Security & Auditing',
+    skills: ['RLS Policies', 'IDOR Testing', 'OWASP Top 10', 'Security Headers', 'Penetration Testing'],
+  },
+  {
+    title: 'Development',
+    skills: ['Next.js', 'React', 'TypeScript', 'Supabase', 'PostgreSQL', 'Tailwind CSS'],
+  },
+  {
+    title: 'SOC & Detection',
+    skills: ['KQL', 'Microsoft Sentinel', 'MITRE ATT&CK', 'YARA', 'Threat Intel'],
+  },
+];
+
+export const STATS = [
+  { value: '48h', label: 'Audit delivery' },
+  { value: '10+', label: 'Years experience' },
+  { value: '100%', label: 'Fixes included' },
+  { value: '24/7', label: 'Support' },
+];
